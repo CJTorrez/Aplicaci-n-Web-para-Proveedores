@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --color-pine: #122d27;
+  --color-leaf: #21654f;
+  --color-mist: #edf5ef;
+  --color-paper: #f5f7f4;
+  --color-line: #dbe5de;
+}
+
+@layer base {
+  body { @apply min-w-0 bg-paper text-pine antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 3px; }
+}
